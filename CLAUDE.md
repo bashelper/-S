@@ -21,7 +21,21 @@
 - Помічник Бухгалтера — АІ
 - Власні проєкти з просування (креативи, сайти, органіка, таргет)
 - Майбутній сервіс просування бізнесу для клієнтів на базі ШІ
-(Назви, сайти й хостинг додаватимуться по ходу роботи.)
+
+### OblikAI (Помічник Бухгалтера — АІ)
+- Сайт: https://oblikai.online/
+- Instagram: https://www.instagram.com/oblikai.online/
+- Facebook: reel https://www.facebook.com/reel/2064738880906102/ (в описі не можна активні посилання — ліміт «0 links left»)
+- YouTube Shorts: https://youtube.com/shorts/eunHa4s3uIk
+- TikTok: @oblikai.online (відео було на перевірці)
+- Threads: https://www.threads.com/@oblikai.online
+- LinkedIn: профіль bashelper (публікація ролика)
+- Ролики: 35-секундні вертикальні, публікуються в Instagram, Facebook, YouTube Shorts, TikTok, Threads, LinkedIn.
+
+### Лендінг ОСАГО (страхування)
+- Є готовий односторінковий сайт `osago-landing.zip` (поза репозиторієм).
+
+(Хостинг та інші проєкти додаватимуться по ходу роботи.)
 
 ## Як оновлювати MEMORY.md
 Не чекати команди «онови пам'ять» і не чекати кінця сесії. Записувати одразу при:
