@@ -23,7 +23,7 @@
 - Майбутній сервіс просування бізнесу для клієнтів на базі ШІ
 
 ### OblikAI (Помічник Бухгалтера — АІ)
-- Сайт: https://oblikai.online/
+- Сайт: https://oblikai.online/ (хостинг: Hostinger)
 - Instagram: https://www.instagram.com/oblikai.online/
 - Facebook: reel https://www.facebook.com/reel/2064738880906102/ (в описі не можна активні посилання — ліміт «0 links left»)
 - YouTube Shorts: https://youtube.com/shorts/eunHa4s3uIk
@@ -33,9 +33,9 @@
 - Ролики: 35-секундні вертикальні, публікуються в Instagram, Facebook, YouTube Shorts, TikTok, Threads, LinkedIn.
 
 ### Лендінг ОСАГО (страхування)
-- Є готовий односторінковий сайт `osago-landing.zip` (поза репозиторієм).
+- Це проєкт: готовий односторінковий сайт `osago-landing.zip` (поза репозиторієм), ще не опублікований, хостинг не обрано.
 
-(Хостинг та інші проєкти додаватимуться по ходу роботи.)
+(Інші проєкти додаватимуться по ходу роботи.)
 
 ## Як оновлювати MEMORY.md
 Не чекати команди «онови пам'ять» і не чекати кінця сесії. Записувати одразу при:

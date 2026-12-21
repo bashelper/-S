@@ -16,3 +16,7 @@
 - Додано в `CLAUDE.md`: сайт oblikai.online та акаунти в соцмережах (IG, FB, YouTube Shorts, TikTok, Threads, LinkedIn).
 - Є лендінг ОСАГО (`osago-landing.zip`, поза репо).
 - Facebook: в описі не можна активні посилання (ліміт «0 links left»).
+
+## 2026-12-21 — Хостинг
+- oblikai.online розміщений на Hostinger (конектора в Claude немає; заливати вручну через hPanel/FTP або деплой з GitHub).
+- Лендінг ОСАГО ще не опублікований, хостинг не обрано.
